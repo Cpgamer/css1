@@ -3,6 +3,7 @@
     margin: 0;
     box-sizing: border-box;
 }
+/*
 
 body {
     background-color: #000000;
@@ -30,6 +31,14 @@ body {
     padding: 10px 10px 10px 30px;
     font-size: larger;
     
+}
+#b2 {
+    position: absolute;
+    right: 200px;
+    top: 150px;
+    width: 700px;
+    height: 350px;
+    transform: scaleX(-1);
 }
 
 .business-consulting {
