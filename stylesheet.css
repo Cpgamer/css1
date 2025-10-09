@@ -1,27 +1,26 @@
 * {
-    margin: 0;
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 
 body {
     background-color: #000000;
-   
     color: white;
     font-size: larger;
 }
 
 #b1 {
-    color: rgb(255, 230, 0);
     background-color: #b32222;
-    border: none;
+    color: rgb(255, 230, 0);
     padding: 10px 20px;
+    font-size: 16px;
     text-align: center;
-position: absolute;
+    position: absolute;
+    border: none;
     right: 20px;
     top: 20px;
     text-decoration: none;
-    font-size: 16px;
     cursor: pointer;
 }
 
@@ -53,8 +52,8 @@ position: absolute;
 }
 
 .footer{
-    color: white;
     background-color: #b32222;
+    color: white;
     padding: 5px 10px 5px 30px;
     position: fixed;
     bottom: 0px;
