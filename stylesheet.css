@@ -60,7 +60,7 @@ body {
     color: rgb(255, 230, 0);
     text-decoration: none;
 }
-/* l1 er id en til lenken på selve nettsiden*/ 
+/* l1 er id en til lenken på selve nettsiden, color bestemmer fargen lenken skal ha (gul) og text decoration none fjerner streken under lenker*/ 
 
 .links {
     color: rgb(255, 230, 0);
@@ -68,6 +68,8 @@ body {
     justify-content: space-between;
     margin-right: 90px;
 }
+
+/* links er klassen til alle lenkene i footeren color bestemer fargen tekst decoration fjerner linjen under lenkene, justify content bestemmer at det skal være mellomrom i mellom lenkene, margin bestemmer hvor langt mellomrommet mellom hver lenke skal være*/
 
 .footer{
     background-color: #b32222;
@@ -78,3 +80,5 @@ body {
     width: 100%;
     left: 0px;
 }
+
+/* klassen footer bestemmer hvilken farge bakgrunnen og teksten som ikke er oener skal ha, padding bestemmer hvor innholdet i footeren skal begynne resten av koden skal være fast nederst på siden og dekke hele bredden av siden*/
