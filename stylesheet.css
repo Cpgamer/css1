@@ -3,7 +3,7 @@
     margin: 0;
     box-sizing: border-box;
 }
-/*
+/* setter regler som skal gjelde for hele nettsiden */
 
 body {
     background-color: #000000;
@@ -11,6 +11,7 @@ body {
     font-size: larger;
 }
 
+/*setter bakgrunnsfarge, tekstfarge og fontstørrelse for hoveddelen av nettsiden*/
 #b1 {
     background-color: #b32222;
     color: rgb(255, 230, 0);
@@ -24,7 +25,9 @@ body {
     text-decoration: none;
     cursor: pointer;
 }
-
+/* setter bakgrunnsfarge, tekstfarge, padding, fontstørrelse, tekstjustering, posisjonering, border (skjermgrense) for knappen øverst til høyre på nettsiden*/
+/* id b1 refereres til i html-filen b1 er id en til knappen til øverst til høyre*/
+/* posisjonen er absolutt gjør at knappen kan flyttes med kommadoene right og top*/
 .header {
     background-color: #000000;
     color: white;
@@ -32,6 +35,9 @@ body {
     font-size: larger;
     
 }
+/*setter bakgrunnsfarge, tekstfarge, padding og fontstørrelse for delen øverst på nettsiden*/
+/* klassen header refereres til i html-filen header er klassen til overskriften øverst på nettsiden*/
+
 #b2 {
     position: absolute;
     right: 200px;
@@ -40,6 +46,7 @@ body {
     height: 350px;
     transform: scaleX(-1);
 }
+/* id b2 definerer regelen til bildet pånhøyre side av nettsiden*/
 
 .business-consulting {
     background-color: #000000;
@@ -47,11 +54,13 @@ body {
     padding: 20px 30px 20px 30px;
      font-size: larger;
 }
+/* klassen business-consulting setter regler for hvor teksten skal være (padding) bakgrunsfarge og tekstfarge hvor stor teksten skal være*/
 
 #l1 {
     color: rgb(255, 230, 0);
     text-decoration: none;
 }
+/* l1 er id en til lenken på selve nettsiden*/ 
 
 .links {
     color: rgb(255, 230, 0);
